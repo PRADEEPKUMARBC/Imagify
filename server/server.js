@@ -16,6 +16,6 @@ await connectDB()
 app.use('/api/user', userRouter)
 app.use('/api/image', imageRouter)
 
-app.get('/', (req, res) => res.send(" Hello API "))
+app.get('/', (req, res) => res.send("Server is Live!"))
 
 app.listen(PORT, ()=> console.log('Server is running on port ' + PORT ))
